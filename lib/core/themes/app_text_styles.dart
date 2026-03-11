@@ -33,6 +33,15 @@ class AppTextStyles {
     color: AppColors.black,
   );
 
+  /// s16, l24, bold
+  static const TextStyle s16Bold = TextStyle(
+    fontFamily: _fontFamily,
+    fontSize: 16,
+    height: 24 / 16,
+    fontWeight: FontWeight.w700,
+    color: AppColors.black,
+  );
+
   /// s16, l24, medium
   static const TextStyle s16Medium = TextStyle(
     fontFamily: _fontFamily,

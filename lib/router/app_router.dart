@@ -1,8 +1,8 @@
 import 'package:go_router/go_router.dart';
 import 'package:kotoba_app/core/ui/main_shell.dart';
-import 'package:kotoba_app/feature/learn/learn_screen.dart';
-import 'package:kotoba_app/feature/profile/profile_screen.dart';
-import 'package:kotoba_app/feature/review/review_screen.dart';
+import 'package:kotoba_app/screens/learn/learn_screen.dart';
+import 'package:kotoba_app/screens/profile/profile_screen.dart';
+import 'package:kotoba_app/feature/home/review_screen.dart';
 
 class AppRoutes {
   static const learn = '/learn';

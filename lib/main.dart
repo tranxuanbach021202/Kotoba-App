@@ -2,16 +2,21 @@ import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:kotoba_app/router/app_router.dart';
 
-// void _initializeApp() async {
-//   // Initialize any necessary services or configurations here
+import 'core/database/database_seeder.dart';
+import 'core/database/hive_init.dart';
 
-//   await Future.wait([EasyLocalization.ensureInitialized()]);
-// }
+Future<void> _initializeApp() async {
+  // Initialize any necessary services or configurations here
+
+  await EasyLocalization.ensureInitialized();
+  await HiveInit.init();
+  await DatabaseSeeder.seed();
+}
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
-  await EasyLocalization.ensureInitialized();
+  await _initializeApp();
 
   runApp(
     EasyLocalization(

@@ -1,0 +1,270 @@
+{
+  "lesson": 22,
+  "total_words": 24,
+  "vocabulary": [
+    {
+      "stt": 1,
+      "tu_vung": "[シャツを～]きます",
+      "romaji": "[shatsuwo～]kimasu",
+      "audio": "audio\\minna\\bai22\\kimasu.mp3",
+      "tu_loai": "",
+      "han_tu": "[シャツを～]着ます",
+      "am_han": "TRƯỚC",
+      "nghia": "mặc [áo sơ mi, v.v.]",
+      "audio_file": "kimasu.mp3"
+    },
+    {
+      "stt": 2,
+      "tu_vung": "[くつを～] はきます",
+      "romaji": "[kutsuwo～] hakimasu",
+      "audio": "audio\\minna\\bai22\\hakimasu.mp3",
+      "tu_loai": "",
+      "han_tu": "[靴を～]",
+      "am_han": "NGOA",
+      "nghia": "đi, mặc [giầy, quần âu, v.v.]",
+      "audio_file": "hakimasu.mp3"
+    },
+    {
+      "stt": 3,
+      "tu_vung": "[ぼうしを～]かぶります",
+      "romaji": "[boushiwo～]kaburimasu",
+      "audio": "audio\\minna\\bai22\\kaburimasu.mp3",
+      "tu_loai": "",
+      "han_tu": "[帽子を～]",
+      "am_han": "MẠO TỬ",
+      "nghia": "đội [mũ, v.v.]",
+      "audio_file": "kaburimasu.mp3"
+    },
+    {
+      "stt": 4,
+      "tu_vung": "[めがねを～]かけます",
+      "romaji": "[meganewo～]kakemasu",
+      "audio": "audio\\minna\\bai22\\kakemasu.mp3",
+      "tu_loai": "",
+      "han_tu": "[眼鏡を～]",
+      "am_han": "NHÃN KÍNH",
+      "nghia": "đeo [kính]",
+      "audio_file": "kakemasu.mp3"
+    },
+    {
+      "stt": 5,
+      "tu_vung": "うまれます",
+      "romaji": "umaremasu",
+      "audio": "audio\\minna\\bai22\\umaremasu.mp3",
+      "tu_loai": "",
+      "han_tu": "生まれます",
+      "am_han": "SINH",
+      "nghia": "sinh ra",
+      "audio_file": "umaremasu.mp3"
+    },
+    {
+      "stt": 6,
+      "tu_vung": "コート",
+      "romaji": "koｰto",
+      "audio": "audio\\minna\\bai22\\k_kooto.mp3",
+      "tu_loai": "",
+      "han_tu": "",
+      "am_han": "",
+      "nghia": "áo khoác",
+      "audio_file": "k_kooto.mp3"
+    },
+    {
+      "stt": 7,
+      "tu_vung": "スーツ",
+      "romaji": "suｰtsu",
+      "audio": "audio\\minna\\bai22\\k_suutsu.mp3",
+      "tu_loai": "",
+      "han_tu": "",
+      "am_han": "",
+      "nghia": "com-lê",
+      "audio_file": "k_suutsu.mp3"
+    },
+    {
+      "stt": 8,
+      "tu_vung": "セーター",
+      "romaji": "seｰtaｰ",
+      "audio": "audio\\minna\\bai22\\k_seetaa.mp3",
+      "tu_loai": "",
+      "han_tu": "",
+      "am_han": "",
+      "nghia": "áo len",
+      "audio_file": "k_seetaa.mp3"
+    },
+    {
+      "stt": 9,
+      "tu_vung": "ぼうし",
+      "romaji": "boushi",
+      "audio": "audio\\minna\\bai22\\boushi.mp3",
+      "tu_loai": "",
+      "han_tu": "帽子",
+      "am_han": "MẠO TỬ",
+      "nghia": "mũ",
+      "audio_file": "boushi.mp3"
+    },
+    {
+      "stt": 10,
+      "tu_vung": "めがね",
+      "romaji": "megane",
+      "audio": "audio\\minna\\bai22\\megane.mp3",
+      "tu_loai": "",
+      "han_tu": "眼鏡",
+      "am_han": "NHÃN KÍNH",
+      "nghia": "kính",
+      "audio_file": "megane.mp3"
+    },
+    {
+      "stt": 11,
+      "tu_vung": "よく",
+      "romaji": "yoku",
+      "audio": "audio\\minna\\bai22\\yoku.mp3",
+      "tu_loai": "",
+      "han_tu": "",
+      "am_han": "",
+      "nghia": "tốt, rõ (chỉ mức độ)",
+      "audio_file": "yoku.mp3"
+    },
+    {
+      "stt": 12,
+      "tu_vung": "おめでとう　ございます。",
+      "romaji": "omedetou gozaimasu｡",
+      "audio": "audio\\minna\\bai22\\omedetougozaimasu.mp3",
+      "tu_loai": "",
+      "han_tu": "",
+      "am_han": "",
+      "nghia": "Chúc mừng.",
+      "audio_file": "omedetougozaimasu.mp3"
+    },
+    {
+      "stt": 13,
+      "tu_vung": "こちら",
+      "romaji": "kochira",
+      "audio": "audio\\minna\\bai22\\kochira.mp3",
+      "tu_loai": "",
+      "han_tu": "",
+      "am_han": "",
+      "nghia": "phía này, đằng này, chỗ này, đây",
+      "audio_file": "kochira.mp3"
+    },
+    {
+      "stt": 14,
+      "tu_vung": "やちん",
+      "romaji": "yachin",
+      "audio": "audio\\minna\\bai22\\yachin.mp3",
+      "tu_loai": "",
+      "han_tu": "家賃",
+      "am_han": "GIA NHẪM",
+      "nghia": "tiền thuê nhà",
+      "audio_file": "yachin.mp3"
+    },
+    {
+      "stt": 15,
+      "tu_vung": "うーん。",
+      "romaji": "uｰn｡",
+      "audio": "audio\\minna\\bai22\\uun.mp3",
+      "tu_loai": "",
+      "han_tu": "",
+      "am_han": "",
+      "nghia": "ừ~./ Để tôi xem./ Thế nào nhỉ.",
+      "audio_file": "uun.mp3"
+    },
+    {
+      "stt": 16,
+      "tu_vung": "ダイニングキチン",
+      "romaji": "dainingukichin",
+      "audio": "audio\\minna\\bai22\\k_dainingukichin.mp3",
+      "tu_loai": "",
+      "han_tu": "",
+      "am_han": "",
+      "nghia": "bếp kèm phòng ăn",
+      "audio_file": "k_dainingukichin.mp3"
+    },
+    {
+      "stt": 17,
+      "tu_vung": "わしつ",
+      "romaji": "washitsu",
+      "audio": "audio\\minna\\bai22\\washitsu.wav",
+      "tu_loai": "",
+      "han_tu": "和室",
+      "am_han": "HÒA THẤT",
+      "nghia": "phòng kiểu Nhật",
+      "audio_file": "washitsu.wav"
+    },
+    {
+      "stt": 18,
+      "tu_vung": "おしいれ",
+      "romaji": "oshiire",
+      "audio": "audio\\minna\\bai22\\oshiire.mp3",
+      "tu_loai": "",
+      "han_tu": "押入れ",
+      "am_han": "ÁP NHẬP",
+      "nghia": "Chổ để chăn gối trong một căn phòng kiểu Nhật",
+      "audio_file": "oshiire.mp3"
+    },
+    {
+      "stt": 19,
+      "tu_vung": "ふとん",
+      "romaji": "futon",
+      "audio": "audio\\minna\\bai22\\futon.mp3",
+      "tu_loai": "",
+      "han_tu": "布団",
+      "am_han": "BỐ ĐOÀN",
+      "nghia": "chăn, đệm",
+      "audio_file": "futon.mp3"
+    },
+    {
+      "stt": 20,
+      "tu_vung": "アパート",
+      "romaji": "apaｰto",
+      "audio": "audio\\minna\\bai22\\k_apaato.mp3",
+      "tu_loai": "",
+      "han_tu": "",
+      "am_han": "",
+      "nghia": "nhà chung cư",
+      "audio_file": "k_apaato.mp3"
+    },
+    {
+      "stt": 21,
+      "tu_vung": "パリ",
+      "romaji": "pari",
+      "audio": "audio\\minna\\bai22\\k_pari.wav",
+      "tu_loai": "",
+      "han_tu": "",
+      "am_han": "",
+      "nghia": "Pari",
+      "audio_file": "k_pari.wav"
+    },
+    {
+      "stt": 22,
+      "tu_vung": "ばんりのちょうじょう",
+      "romaji": "banrinochoujou",
+      "audio": "audio\\minna\\bai22\\banrinochoujou.wav",
+      "tu_loai": "",
+      "han_tu": "万里の長城",
+      "am_han": "VẠN LÝ TRƯỜNG THÀNH",
+      "nghia": "Vạn Lý Trường Thành",
+      "audio_file": "banrinochoujou.wav"
+    },
+    {
+      "stt": 23,
+      "tu_vung": "よかかいはつセンター",
+      "romaji": "yokakaihatsudentaｰ",
+      "audio": "audio\\minna\\bai22\\yokakaihatsusenta.wav",
+      "tu_loai": "",
+      "han_tu": "余暇開発センター",
+      "am_han": "DƯ HẠ KHAI PHÁT",
+      "nghia": "Trung tâm phát triển hoạt động giải trí cho người dân",
+      "audio_file": "yokakaihatsusenta.wav"
+    },
+    {
+      "stt": 24,
+      "tu_vung": "レジャーはくしょ",
+      "romaji": "rejaｰhakusho",
+      "audio": "audio\\minna\\bai22\\rejahakusho.wav",
+      "tu_loai": "",
+      "han_tu": "レジャー白書",
+      "am_han": "BẠCH THƯ",
+      "nghia": "sách trắng về sử dụng thời gian rảnh rỗi",
+      "audio_file": "rejahakusho.wav"
+    }
+  ]
+}

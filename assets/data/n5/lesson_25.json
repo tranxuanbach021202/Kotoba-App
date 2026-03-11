@@ -1,0 +1,193 @@
+{
+  "lesson": 25,
+  "total_words": 17,
+  "vocabulary": [
+    {
+      "stt": 1,
+      "tu_vung": "かんがえます",
+      "romaji": "kangaemasu",
+      "audio": "audio\\minna\\bai25\\kangaemasu.mp3",
+      "tu_loai": "",
+      "han_tu": "考えます",
+      "am_han": "KHẢO",
+      "nghia": "nghĩ, suy nghĩ",
+      "audio_file": "kangaemasu.mp3"
+    },
+    {
+      "stt": 2,
+      "tu_vung": "[えきに～] つきます",
+      "romaji": "[ekini～] tsukimasu",
+      "audio": "audio\\minna\\bai25\\tsukimasu.mp3",
+      "tu_loai": "",
+      "han_tu": "[駅に～]着きます",
+      "am_han": "DỊCH TRƯỚC",
+      "nghia": "đến [ga]",
+      "audio_file": "tsukimasu.mp3"
+    },
+    {
+      "stt": 3,
+      "tu_vung": "りゅうがくします",
+      "romaji": "ryuugakushimasu",
+      "audio": "audio\\minna\\bai25\\ryuugakushimasu.mp3",
+      "tu_loai": "",
+      "han_tu": "留学します",
+      "am_han": "LƯU HỌC",
+      "nghia": "du học",
+      "audio_file": "ryuugakushimasu.mp3"
+    },
+    {
+      "stt": 4,
+      "tu_vung": "[としを～]とります",
+      "romaji": "[toshiwo～]torimasu",
+      "audio": "audio\\minna\\bai25\\torimasu.mp3",
+      "tu_loai": "",
+      "han_tu": "[年を～]取ります",
+      "am_han": "NIÊN THỦ",
+      "nghia": "thêm [tuổi]",
+      "audio_file": "torimasu.mp3"
+    },
+    {
+      "stt": 5,
+      "tu_vung": "いなか",
+      "romaji": "inaka",
+      "audio": "audio\\minna\\bai25\\inaka.mp3",
+      "tu_loai": "",
+      "han_tu": "田舎",
+      "am_han": "ĐIỀN XÁ",
+      "nghia": "quê, nông thôn",
+      "audio_file": "inaka.mp3"
+    },
+    {
+      "stt": 6,
+      "tu_vung": "たいしかん",
+      "romaji": "taishikan",
+      "audio": "audio\\minna\\bai25\\taishikan.mp3",
+      "tu_loai": "",
+      "han_tu": "大使館",
+      "am_han": "ĐẠI SỨ QUÁN",
+      "nghia": "đại sứ quán",
+      "audio_file": "taishikan.mp3"
+    },
+    {
+      "stt": 7,
+      "tu_vung": "グループ",
+      "romaji": "guruｰpu",
+      "audio": "audio\\minna\\bai25\\k_guruupu.mp3",
+      "tu_loai": "",
+      "han_tu": "",
+      "am_han": "",
+      "nghia": "nhóm, đoàn",
+      "audio_file": "k_guruupu.mp3"
+    },
+    {
+      "stt": 8,
+      "tu_vung": "チャンス",
+      "romaji": "chansu",
+      "audio": "audio\\minna\\bai25\\k_chansu.mp3",
+      "tu_loai": "",
+      "han_tu": "",
+      "am_han": "",
+      "nghia": "cơ hội",
+      "audio_file": "k_chansu.mp3"
+    },
+    {
+      "stt": 9,
+      "tu_vung": "おく",
+      "romaji": "oku",
+      "audio": "audio\\minna\\bai25\\oku.mp3",
+      "tu_loai": "",
+      "han_tu": "億",
+      "am_han": "ỨC",
+      "nghia": "bên trong cùng, phía sâu bên trong",
+      "audio_file": "oku.mp3"
+    },
+    {
+      "stt": 10,
+      "tu_vung": "もし[～たら]",
+      "romaji": "moshi[～tara]",
+      "audio": "audio\\minna\\bai25\\moshi.mp3",
+      "tu_loai": "",
+      "han_tu": "",
+      "am_han": "",
+      "nghia": "nếu [~ thì]",
+      "audio_file": "moshi.mp3"
+    },
+    {
+      "stt": 11,
+      "tu_vung": "いくら[～ても]",
+      "romaji": "ikura[～temo]",
+      "audio": "audio\\minna\\bai25\\ikura.mp3",
+      "tu_loai": "",
+      "han_tu": "",
+      "am_han": "",
+      "nghia": "cho dù, thế nào [~ đi nữa]",
+      "audio_file": "ikura.mp3"
+    },
+    {
+      "stt": 12,
+      "tu_vung": "てんきん",
+      "romaji": "tenkin",
+      "audio": "audio\\minna\\bai25\\tenkin.mp3",
+      "tu_loai": "",
+      "han_tu": "転勤",
+      "am_han": "CHUYỂN CẦN",
+      "nghia": "việc chuyển địa điểm làm việc",
+      "audio_file": "tenkin.mp3"
+    },
+    {
+      "stt": 13,
+      "tu_vung": "こと",
+      "romaji": "koto",
+      "audio": "audio\\minna\\bai25\\koto.mp3",
+      "tu_loai": "",
+      "han_tu": "",
+      "am_han": "",
+      "nghia": "việc (~の　こと: việc ~)",
+      "audio_file": "koto.mp3"
+    },
+    {
+      "stt": 14,
+      "tu_vung": "いっぱいのみましょう",
+      "romaji": "ippainomimashou",
+      "audio": "audio\\minna\\bai25\\ippainomimashou.wav",
+      "tu_loai": "",
+      "han_tu": "一杯飲みましょう。",
+      "am_han": "NHẤT BÔI ẨM",
+      "nghia": "Chúng ta cùng uống nhé.",
+      "audio_file": "ippainomimashou.wav"
+    },
+    {
+      "stt": 15,
+      "tu_vung": "「いろいろおせわになりました",
+      "romaji": "｢iroiroosewaninarimashita",
+      "audio": "audio\\minna\\bai25\\iroiroosewaninarimashita.mp3",
+      "tu_loai": "",
+      "han_tu": "[いろいろ]お世話になりました。",
+      "am_han": "THẾ THOẠI",
+      "nghia": "Anh/chị đã giúp tôi (nhiều).",
+      "audio_file": "iroiroosewaninarimashita.mp3"
+    },
+    {
+      "stt": 16,
+      "tu_vung": "がんばります",
+      "romaji": "ganbarimasu",
+      "audio": "audio\\minna\\bai25\\ganbarimasu.mp3",
+      "tu_loai": "",
+      "han_tu": "頑張ります",
+      "am_han": "NGOAN TRƯƠNG",
+      "nghia": "cố, cố gắng",
+      "audio_file": "ganbarimasu.mp3"
+    },
+    {
+      "stt": 17,
+      "tu_vung": "どうぞおげんきで",
+      "romaji": "douzoogenkide",
+      "audio": "audio\\minna\\bai25\\douzoogenkide.mp3",
+      "tu_loai": "",
+      "han_tu": "どうぞお元気で。",
+      "am_han": "NGUYÊN KHÍ",
+      "nghia": "Chúc anh/chị mạnh khỏe.",
+      "audio_file": "douzoogenkide.mp3"
+    }
+  ]
+}
